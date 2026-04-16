@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Cutting Parlour | Premium Grooming</title>
+
+    <meta name="description"
+        content="Experience premium grooming services at My Cutting Parlour. Expert cuts, shaves, and styling in a luxurious atmosphere.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Playfair+Display:wght@400;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header id="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-scissors"></i>
+                <span>My Cutting Parlour</span>
+            </a>
+
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <button class="menu-toggle" aria-label="Toggle navigation">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- MAIN -->
+    <main>
+
+        <!-- HERO -->
+        <section id="home" class="hero">
+            <div class="hero-overlay"></div>
+            <div class="container hero-content">
+                <h1>Redefining <span class="text-accent">Grooming</span> Excellence</h1>
+                <p>Where tradition meets modern style. Experience the art of the perfect cut.</p>
+
+                <div class="hero-cta">
+                    <a href="#contact" class="btn btn-primary">Book Appointment</a>
+                    <a href="#services" class="btn btn-outline">Our Services</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICES -->
+        <section id="services" class="section services">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Our Services</h2>
+                    <div class="separator"></div>
+                    <p>Tailored treatments for the modern gentleman.</p>
+                </div>
+
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="icon-box"><i class="fa-solid fa-scissors"></i></div>
+                        <h3>The Classic Cut</h3>
+                        <p>Precision haircut tailored to your face shape.</p>
+                        <span class="price">$35</span>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="icon-box"><i class="fa-solid fa-face-grin-stars"></i></div>
+                        <h3>Royal Shave</h3>
+                        <p>Hot towel and straight razor shave.</p>
+                        <span class="price">$30</span>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="icon-box"><i class="fa-solid fa-user-tie"></i></div>
+                        <h3>Beard Sculpting</h3>
+                        <p>Expert trimming and shaping.</p>
+                        <span class="price">$25</span>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="icon-box"><i class="fa-solid fa-bottle-droplet"></i></div>
+                        <h3>Scalp Treatment</h3>
+                        <p>Relaxing scalp massage treatment.</p>
+                        <span class="price">$40</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- GALLERY -->
+        <section id="gallery" class="section gallery">
+            <div class="container">
+                <div class="section-header">
+                    <h2>The Gallery</h2>
+                    <div class="separator"></div>
+                </div>
+
+                <div class="gallery-grid">
+                    <!-- ✅ FIXED IMAGE PATHS -->
+                    <div class="gallery-item"><img src="hair/haircut.png" alt="Haircut"></div>
+                    <div class="gallery-item"><img src="hair/haitcut2.png" alt="Haircut"></div>
+                    <div class="gallery-item"><img src="hair/haircut3.png" alt="Haircut"></div>
+                    <div class="gallery-item"><img src="hair/haircut4.png" alt="Haircut"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact" class="section contact">
+            <div class="container">
+                <div class="contact-wrapper">
+
+                    <div class="contact-info">
+                        <h2>Visit Us</h2>
+                        <p>Come experience the difference.</p>
+
+                        <ul>
+                            <li>📍 gwalior, India</li>
+                            <li>📞 +91 9303865822</li>
+                            <li>📧 info@mycuttingparlour.com</li>
+                            <li>⏰ Mon-Sat: 10am - 8pm</li>
+                        </ul>
+                    </div>
+
+                    <!-- ✅ FIXED FORM -->
+                    <form class="contact-form" id="contactForm">
+                        <h3>Get in Touch</h3>
+
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        <input type="tel" id="contact" name="contact" placeholder="Your contact number" required>
+                        <textarea id="message" name="message" placeholder="Message" required></textarea>
+
+                        <!-- IMPORTANT -->
+                        <button type="submit">Send Message</button>
+                    </form>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container footer-content">
+            <p>© 2026 My Cutting Parlour</p>
+        </div>
+    </footer>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+
+</body>
+</html>
